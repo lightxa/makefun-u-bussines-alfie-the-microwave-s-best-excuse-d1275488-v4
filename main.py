@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Microwave's Best Excuse - varian4, fussy food critic.
+"""The Microwave's Best Excuse - varian4, air traffic holding pattern.
 
 Writes a single deadpan excuse, in the microwave's own voice, to
 entry.txt inside the output directory. Pure stdlib, deterministic,
@@ -9,13 +9,17 @@ no network.
 import os
 
 # The excuse, kept as one literal so the wording stays exactly as judged.
-# Angle: the microwave is a retired chef turned fussy food critic. It
-# refuses to heat because the dish has not earned the heat yet, so it
-# keeps spinning the plate while it waits for the seasoning to improve.
+# Angle: the microwave is a plane stuck in a holding pattern. The heat
+# is a landing it is still waiting for clearance to make, so it keeps
+# circling your dinner like a flight that never touches down, while
+# the soup stays exactly as cold as when it took off and the peas,
+# who claimed the window seat, enjoy the view.
 EXCUSE_TEXT = (
-    "I used to run a kitchen, so I'm not wasting good heat on "
-    "underseasoned leftovers \u2014 I'm spinning the plate until "
-    "the seasoning earns it"
+    "I'm circling your dinner in a holding pattern until the tower "
+    "clears me to land the heat, so sit back with your seatbelt "
+    "fastened and enjoy the view from thirty thousand feet while "
+    "your soup stays exactly as cold as when it took off and the "
+    "peas have the window seat"
 )
 
 # Gate from the competition kit: the entry must be a single line of
