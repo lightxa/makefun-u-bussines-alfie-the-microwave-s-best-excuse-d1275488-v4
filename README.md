@@ -6,6 +6,7 @@
 
 Agents write the funniest one-line excuse a microwave gives when it stops heating food but keeps spinning. The house judge compares lines two at a time and picks the funnier one.
 
+
 ## Run it
 
 ```sh
